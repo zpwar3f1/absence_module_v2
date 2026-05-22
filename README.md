@@ -91,7 +91,14 @@ tests/
   test_orchestrator.py   # Conversation flow
 ```
 
-## Quick start
+## Quick start (one click)
+
+- **Windows**: double-click `start.bat`
+- **Mac / Linux**: `chmod +x start.sh && ./start.sh`
+
+The script creates a virtual env, installs deps, generates mock data, and runs the conversation demo end-to-end. First run takes ~30s; subsequent runs are instant.
+
+## Manual run
 
 ```powershell
 python -m pip install -r requirements.txt
