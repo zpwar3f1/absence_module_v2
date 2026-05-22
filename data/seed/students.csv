@@ -1,0 +1,25 @@
+id,name,email,parent_email,enrolled_class_ids
+s1,Student 01,student01@example.com,parent01@example.com,c01|c06
+s2,Student 02,student02@example.com,parent02@example.com,c02|c07
+s3,Student 03,student03@example.com,parent03@example.com,c03|c08
+s4,Student 04,student04@example.com,parent04@example.com,c04|c09
+s5,Student 05,student05@example.com,parent05@example.com,c05|c10
+s6,Student 06,student06@example.com,parent06@example.com,c06|c11
+s7,Student 07,student07@example.com,parent07@example.com,c07|c12
+s8,Student 08,student08@example.com,parent08@example.com,c08|c13
+s9,Student 09,student09@example.com,parent09@example.com,c09|c14
+s10,Student 10,student10@example.com,parent10@example.com,c10|c15
+s11,Student 11,student11@example.com,parent11@example.com,c11|c16
+s12,Student 12,student12@example.com,parent12@example.com,c01|c12
+s13,Student 13,student13@example.com,parent13@example.com,c02|c13
+s14,Student 14,student14@example.com,parent14@example.com,c03|c14
+s15,Student 15,student15@example.com,parent15@example.com,c04|c15
+s16,Student 16,student16@example.com,parent16@example.com,c05|c16
+s17,Student 17,student17@example.com,parent17@example.com,c01|c06
+s18,Student 18,student18@example.com,parent18@example.com,c02|c07
+s19,Student 19,student19@example.com,parent19@example.com,c03|c08
+s20,Student 20,student20@example.com,parent20@example.com,c04|c09
+s21,Student 21,student21@example.com,parent21@example.com,c05|c10
+s22,Student 22,student22@example.com,parent22@example.com,c06|c11
+s23,Student 23,student23@example.com,parent23@example.com,c07|c12
+s24,Student 24,student24@example.com,parent24@example.com,c08|c13
